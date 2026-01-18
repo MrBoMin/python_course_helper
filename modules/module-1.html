@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 1: Programming Foundation - Python Learning Playground</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+    </style>
+</head>
+<body class="bg-gray-50 font-['Inter']">
+
+    <!-- Header Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="../index.html" class="text-xl font-bold text-blue-600 hover:text-blue-700">
+                    ← Python Learning Playground
+                </a>
+                <div class="flex gap-4">
+                    <span class="text-sm font-semibold text-blue-600 bg-blue-100 px-3 py-1 rounded-full">Module 1</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="max-w-7xl mx-auto px-6 py-12">
+        <div class="lg:grid lg:grid-cols-4 lg:gap-8">
+
+            <!-- Sidebar Navigation (Desktop) -->
+            <aside class="hidden lg:block lg:col-span-1">
+                <div class="sidebar bg-white rounded-lg shadow-md p-6">
+                    <h3 class="font-bold text-gray-800 mb-4">On This Page</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#overview" class="text-blue-600 hover:text-blue-800">Overview</a></li>
+                        <li><a href="#learning-objectives" class="text-blue-600 hover:text-blue-800">Learning Objectives</a></li>
+                        <li><a href="#example-1" class="text-blue-600 hover:text-blue-800">Example 1: Habit Tracker</a></li>
+                        <li><a href="#example-2" class="text-blue-600 hover:text-blue-800">Example 2: Focus Timer</a></li>
+                        <li><a href="#example-3" class="text-blue-600 hover:text-blue-800">Example 3: User Input</a></li>
+                        <li><a href="#mini-project" class="text-blue-600 hover:text-blue-800">Mini Project</a></li>
+                        <li><a href="#assignment" class="text-blue-600 hover:text-blue-800">Assignment Challenge</a></li>
+                    </ul>
+
+                    <div class="mt-8 pt-6 border-t border-gray-200">
+                        <h3 class="font-bold text-gray-800 mb-4">All Modules</h3>
+                        <ul class="space-y-2 text-sm">
+                            <li><a href="module-1.html" class="text-blue-600 font-semibold">Module 1</a></li>
+                            <li><a href="module-2.html" class="text-gray-600 hover:text-blue-600">Module 2</a></li>
+                            <li><a href="module-3.html" class="text-gray-600 hover:text-blue-600">Module 3</a></li>
+                            <li><a href="module-4.html" class="text-gray-600 hover:text-blue-600">Module 4</a></li>
+                            <li><a href="module-5.html" class="text-gray-600 hover:text-blue-600">Module 5</a></li>
+                            <li><a href="module-6.html" class="text-gray-600 hover:text-blue-600">Module 6</a></li>
+                            <li><a href="module-7.html" class="text-gray-600 hover:text-blue-600">Module 7</a></li>
+                            <li><a href="module-8.html" class="text-gray-600 hover:text-blue-600">Module 8</a></li>
+                            <li><a href="module-9.html" class="text-gray-600 hover:text-blue-600">Module 9</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content Area -->
+            <main class="lg:col-span-3">
+
+                <!-- Module Header -->
+                <div class="mb-8">
+                    <h1 class="text-4xl font-bold text-gray-800 mb-4">Module 1: Programming Foundation with Python</h1>
+                    <p class="text-lg text-gray-600">Master the fundamentals: variables, input/output, control flow, and building your first programs.</p>
+                </div>
+
+                <!-- Learning Objectives -->
+                <div id="learning-objectives" class="learning-objectives">
+                    <h2 class="text-2xl font-bold mb-4">Learning Objectives</h2>
+                    <ul>
+                        <li>Understand variables, data types, and basic Python syntax</li>
+                        <li>Work with user input and output using print() and input()</li>
+                        <li>Learn control flow with loops and conditional statements</li>
+                        <li>Build simple interactive programs from scratch</li>
+                        <li>Apply programming concepts to create personal productivity tools</li>
+                    </ul>
+                </div>
+
+                <div class="section-divider"></div>
+
+                <!-- Concept Overview -->
+                <section id="overview" class="mb-12">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">Concept Overview</h2>
+                    <div class="bg-white rounded-lg shadow-md p-8">
+                        <p class="text-gray-700 mb-4">
+                            <strong>Programming Foundation with Python</strong> is where your coding journey begins. In this module,
+                            you'll learn the essential building blocks of programming: how to store information in variables, interact
+                            with users through input and output, and control the flow of your programs using loops and conditions.
+                        </p>
+                        <p class="text-gray-700 mb-4">
+                            Every program you write starts with these fundamentals. You'll discover how to break down problems into
+                            logical steps, translate your ideas into code, and create programs that actually do something useful.
+                            We focus on building <strong>personal growth tools</strong> because the best way to learn programming
+                            is to build things you'll actually use.
+                        </p>
+                        <p class="text-gray-700">
+                            By the end of this module, you'll be comfortable writing Python programs that accept user input, process
+                            data, make decisions, and produce meaningful output. These skills form the foundation for everything
+                            you'll build in future modules.
+                        </p>
+                    </div>
+                </section>
+
+                <div class="section-divider"></div>
+
+                <!-- Example Programs Section -->
+                <section class="mb-12">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-8">Example Programs</h2>
+
+                    <!-- Example 1: Simple Habit Tracker -->
+                    <article id="example-1" class="mb-12 bg-white rounded-lg shadow-md p-8">
+                        <div class="flex items-start justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-gray-800">Example 1: Simple Habit Tracker</h3>
+                            <input type="checkbox" class="progress-checkbox" data-item-id="module-1-example-1" aria-label="Mark as completed">
+                        </div>
+
+                        <p class="text-gray-700 mb-4">
+                            This example demonstrates the basics of user input, string formatting, and output. You'll learn how to
+                            accept user input using <code class="bg-gray-100 px-2 py-1 rounded text-sm">input()</code> and display
+                            formatted messages using f-strings.
+                        </p>
+
+                        <div class="code-block-wrapper">
+                            <pre><code class="language-python"># Basic habit logging
+print("=== Daily Habit Tracker ===")
+habit_name = input("What habit did you complete today? ")
+completion_time = input("What time did you complete it? ")
+
+print(f"\n✓ Great! You completed '{habit_name}' at {completion_time}")
+print("Keep building consistency!")</code></pre>
+                        </div>
+
+                        <div class="mt-6">
+                            <h4 class="font-bold text-gray-800 mb-2">Expected Output:</h4>
+                            <div class="output-block">=== Daily Habit Tracker ===
+What habit did you complete today? Morning workout
+What time did you complete it? 6:30 AM
+
+✓ Great! You completed 'Morning workout' at 6:30 AM
+Keep building consistency!</div>
+                        </div>
+
+                        <div class="mt-6">
+                            <h4 class="font-bold text-gray-800 mb-3">Key Concepts:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="concept-badge">print() function</span>
+                                <span class="concept-badge">input() function</span>
+                                <span class="concept-badge">Variables</span>
+                                <span class="concept-badge">String formatting (f-strings)</span>
+                                <span class="concept-badge">User interaction</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Example 2: Focus Session Timer -->
+                    <article id="example-2" class="mb-12 bg-white rounded-lg shadow-md p-8">
+                        <div class="flex items-start justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-gray-800">Example 2: Focus Session Timer</h3>
+                            <input type="checkbox" class="progress-checkbox" data-item-id="module-1-example-2" aria-label="Mark as completed">
+                        </div>
+
+                        <p class="text-gray-700 mb-4">
+                            This program introduces loops and the <code class="bg-gray-100 px-2 py-1 rounded text-sm">time</code> module.
+                            You'll learn how to use <code class="bg-gray-100 px-2 py-1 rounded text-sm">for</code> loops to repeat actions
+                            and work with external libraries to add functionality.
+                        </p>
+
+                        <div class="code-block-wrapper">
+                            <pre><code class="language-python">import time
+
+print("=== Focus Session Timer ===")
+duration = int(input("How many minutes do you want to focus? "))
+
+print(f"\nStarting {duration}-minute focus session...")
+print("Stay focused! ⏱️\n")
+
+for minute in range(1, duration + 1):
+    time.sleep(60)  # Wait 1 minute
+    print(f"✓ {minute} minute(s) completed")
+
+print(f"\n🎉 Congratulations! You completed {duration} minutes of focused work!")</code></pre>
+                        </div>
+
+                        <div class="mt-6">
+                            <h4 class="font-bold text-gray-800 mb-2">Expected Output:</h4>
+                            <div class="output-block">=== Focus Session Timer ===
+How many minutes do you want to focus? 3
+
+Starting 3-minute focus session...
+Stay focused! ⏱️
+
+✓ 1 minute(s) completed
+✓ 2 minute(s) completed
+✓ 3 minute(s) completed
+
+🎉 Congratulations! You completed 3 minutes of focused work!</div>
+                        </div>
+
+                        <div class="mt-6">
+                            <h4 class="font-bold text-gray-800 mb-3">Key Concepts:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="concept-badge">Importing modules</span>
+                                <span class="concept-badge">Type conversion (int())</span>
+                                <span class="concept-badge">for loops</span>
+                                <span class="concept-badge">range() function</span>
+                                <span class="concept-badge">time.sleep()</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Example 3: Interactive User Input -->
+                    <article id="example-3" class="mb-12 bg-white rounded-lg shadow-md p-8">
+                        <div class="flex items-start justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-gray-800">Example 3: Goal Setting Assistant</h3>
+                            <input type="checkbox" class="progress-checkbox" data-item-id="module-1-example-3" aria-label="Mark as completed">
+                        </div>
+
+                        <p class="text-gray-700 mb-4">
+                            Learn how to collect multiple inputs, perform calculations, and create a more interactive experience.
+                            This example shows conditional logic and string manipulation.
+                        </p>
+
+                        <div class="code-block-wrapper">
+                            <pre><code class="language-python">print("=== Goal Setting Assistant ===\n")
+
+goal = input("What goal do you want to achieve? ")
+current_level = int(input("Current level (1-10): "))
+target_level = int(input("Target level (1-10): "))
+
+gap = target_level - current_level
+
+print(f"\n📊 Goal Analysis:")
+print(f"Goal: {goal}")
+print(f"Current Level: {current_level}/10")
+print(f"Target Level: {target_level}/10")
+print(f"Gap to close: {gap} levels")
+
+if gap > 0:
+    print(f"\n💪 You need to improve by {gap} levels. Let's create a plan!")
+elif gap == 0:
+    print("\n✨ You're already at your target level! Time to set a new goal.")
+else:
+    print("\n🎯 Your target is lower than current level. Consider raising it!")</code></pre>
+                        </div>
+
+                        <div class="mt-6">
+                            <h4 class="font-bold text-gray-800 mb-2">Expected Output:</h4>
+                            <div class="output-block">=== Goal Setting Assistant ===
+
+What goal do you want to achieve? Python Programming
+Current level (1-10): 3
+Target level (1-10): 8
+
+📊 Goal Analysis:
+Goal: Python Programming
+Current Level: 3/10
+Target Level: 8/10
+Gap to close: 5 levels
+
+💪 You need to improve by 5 levels. Let's create a plan!</div>
+                        </div>
+
+                        <div class="mt-6">
+                            <h4 class="font-bold text-gray-800 mb-3">Key Concepts:</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="concept-badge">Multiple inputs</span>
+                                <span class="concept-badge">Arithmetic operations</span>
+                                <span class="concept-badge">if/elif/else statements</span>
+                                <span class="concept-badge">Comparison operators</span>
+                                <span class="concept-badge">Conditional logic</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </section>
+
+                <div class="section-divider"></div>
+
+                <!-- Mini Project Section -->
+                <section id="mini-project" class="mb-12">
+                    <div class="project-box">
+                        <h2 class="text-3xl font-bold mb-4">Mini Project: Daily Reflection Logger</h2>
+                        <p class="mb-4">
+                            Build a complete program that helps users reflect on their day. This project combines all the
+                            concepts you've learned: variables, input/output, string formatting, and working with modules.
+                        </p>
+                        <p class="mb-4 font-semibold">
+                            📝 Project Goal: Create an interactive daily reflection tool that prompts users with questions
+                            and displays a formatted summary of their responses.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-8 mt-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Complete Code:</h3>
+
+                        <div class="code-block-wrapper">
+                            <pre><code class="language-python">from datetime import datetime
+
+print("=== Daily Reflection Logger ===\n")
+
+today = datetime.now().strftime("%Y-%m-%d")
+print(f"Date: {today}\n")
+
+print("Answer these reflection questions:")
+learned = input("1. What did you learn today? ")
+challenge = input("2. What was your biggest challenge? ")
+grateful = input("3. What are you grateful for? ")
+tomorrow = input("4. What's your main goal for tomorrow? ")
+
+print("\n" + "="*50)
+print("YOUR DAILY REFLECTION")
+print("="*50)
+print(f"Date: {today}")
+print(f"\nLearned: {learned}")
+print(f"Challenge: {challenge}")
+print(f"Grateful for: {grateful}")
+print(f"Tomorrow's goal: {tomorrow}")
+print("="*50)</code></pre>
+                        </div>
+
+                        <div class="mt-6">
+                            <h4 class="font-bold text-gray-800 mb-2">Expected Output:</h4>
+                            <div class="output-block">=== Daily Reflection Logger ===
+
+Date: 2026-01-18
+
+Answer these reflection questions:
+1. What did you learn today? Python basics and variables
+2. What was your biggest challenge? Understanding loops
+3. What are you grateful for? My learning opportunity
+4. What's your main goal for tomorrow? Practice more code examples
+
+==================================================
+YOUR DAILY REFLECTION
+==================================================
+Date: 2026-01-18
+
+Learned: Python basics and variables
+Challenge: Understanding loops
+Grateful for: My learning opportunity
+Tomorrow's goal: Practice more code examples
+==================================================</div>
+                        </div>
+
+                        <div class="mt-6 bg-blue-50 border-l-4 border-blue-500 p-4">
+                            <h4 class="font-bold text-blue-900 mb-2">💡 Enhancement Ideas:</h4>
+                            <ul class="list-disc list-inside text-blue-800 space-y-1">
+                                <li>Add more reflection questions</li>
+                                <li>Include a mood rating (1-10)</li>
+                                <li>Add a motivational quote at the end</li>
+                                <li>Format the output with emojis or ASCII art</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="section-divider"></div>
+
+                <!-- Assignment Challenge Section -->
+                <section id="assignment" class="mb-12">
+                    <div class="challenge-box">
+                        <h2 class="text-3xl font-bold mb-4">Assignment Challenge: Personal Productivity Score Calculator</h2>
+                        <p class="mb-4">
+                            Create a program that calculates a daily productivity score based on multiple factors.
+                            This challenge will test your understanding of input, calculations, and conditional logic.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-md p-8 mt-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Requirements:</h3>
+                        <ul class="list-disc list-inside text-gray-700 space-y-2 mb-6">
+                            <li>Ask the user for their name</li>
+                            <li>Collect the following information:
+                                <ul class="list-disc list-inside ml-6 mt-2">
+                                    <li>Hours of focused work (number)</li>
+                                    <li>Number of tasks completed (number)</li>
+                                    <li>Hours of sleep last night (number)</li>
+                                    <li>Exercise completed (yes/no)</li>
+                                </ul>
+                            </li>
+                            <li>Calculate a productivity score using this formula:
+                                <code class="block bg-gray-100 p-2 rounded my-2">score = (focus_hours * 10) + (tasks * 5) + (sleep_hours * 3) + (exercise_bonus)</code>
+                                <span class="text-sm text-gray-600">(exercise_bonus = 20 if yes, 0 if no)</span>
+                            </li>
+                            <li>Display a personalized report with the score</li>
+                            <li>Give feedback based on the score:
+                                <ul class="list-disc list-inside ml-6 mt-2">
+                                    <li>Score ≥ 100: "Outstanding day!"</li>
+                                    <li>Score 70-99: "Great work!"</li>
+                                    <li>Score 40-69: "Good effort!"</li>
+                                    <li>Score &lt; 40: "Tomorrow is a new opportunity!"</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Bonus Challenge:</h3>
+                        <div class="bg-yellow-50 border-l-4 border-yellow-500 p-4">
+                            <ul class="list-disc list-inside text-gray-700 space-y-1">
+                                <li>Add date/time using the <code>datetime</code> module</li>
+                                <li>Show which area needs improvement (if score is low)</li>
+                                <li>Format the output with nice borders and emojis</li>
+                                <li>Add input validation (e.g., check if hours are reasonable)</li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-6 bg-green-50 border-l-4 border-green-500 p-4">
+                            <p class="text-green-900">
+                                <strong>💻 Hint:</strong> Start by writing pseudocode (plain English steps) before coding.
+                                Test your program with different inputs to make sure the calculations are correct!
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Navigation Buttons -->
+                <div class="flex justify-between items-center mt-12 pt-8 border-t border-gray-200">
+                    <a href="../index.html" class="text-blue-600 hover:text-blue-800 font-semibold flex items-center">
+                        ← Back to Home
+                    </a>
+                    <a href="module-2.html" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-lg transition-colors flex items-center">
+                        Next: Module 2 →
+                    </a>
+                </div>
+
+            </main>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-300 mt-20">
+        <div class="max-w-7xl mx-auto px-6 py-8 text-center">
+            <p class="mb-2">Python Learning Playground - Technortal Course</p>
+            <p class="text-sm text-gray-400">Module 1: Programming Foundation with Python</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
